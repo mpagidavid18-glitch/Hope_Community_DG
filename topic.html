@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Work — HCDG</title>
+  <meta name="description" content="HCDG's work in Kakinzi-Lugagala.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section>
+      <div class="container">
+        <p style="font-size: .85rem;"><a href="work.html">Our work</a> › <span id="crumb">…</span></p>
+        <h1 id="title">…</h1>
+        <p class="measure" style="font-size: var(--step-1); color: var(--ink-soft);" id="summary">…</p>
+        <div class="woven" aria-hidden="true">
+          <svg viewBox="0 0 140 10" preserveAspectRatio="none">
+            <path d="M0 5 L7 1 L14 5 L21 9 L28 5 L35 1 L42 5 L49 9 L56 5 L63 1 L70 5 L77 9 L84 5 L91 1 L98 5 L105 9 L112 5 L119 1 L126 5 L133 9 L140 5"
+                  fill="none" stroke="currentColor" stroke-width="1.2"/>
+          </svg>
+        </div>
+        <article class="measure" id="body"></article>
+        <p style="margin-top: 2rem;">
+          <a class="btn btn-outline" href="work.html">← All work</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="header.js"></script>
+  <script src="footer.js"></script>
+  <script>
+  var TOPICS = {
+    "community-education": {
+      title: "Community education",
+      summary: "Plain-language sessions on health, rights, hygiene and life skills, held where people already gather.",
+      html: `
+        <h2>The problem, in Kakinzi terms</h2>
+        <p>Many families here have limited access to clear, practical information about everyday health, hygiene and legal rights. Information often arrives late, or only in English, or only from a distance.</p>
+        <h2>What HCDG does</h2>
+        <ul>
+          <li>Organises village-level learning sessions led by local facilitators.</li>
+          <li>Publishes short, illustrated guides in Luganda and English.</li>
+          <li>Runs music, dance and drama activities that carry a message people remember.</li>
+          <li>Works with schools, churches, mosques and local councils so sessions reach the people who need them.</li>
+        </ul>
+        <h2>Who it helps</h2>
+        <p>Young people, mothers, fathers, elders and community leaders across Kakinzi-Lugagala and nearby villages.</p>
+        <h2>Take part</h2>
+        <p>Volunteer as a facilitator, or ask us to bring a session to your village.</p>
+      `
+    },
+    "advocacy": {
+      title: "Advocacy",
+      summary: "Helping residents understand their rights and speak with one voice on the issues that affect them.",
+      html: `
+        <h2>The problem, in Kakinzi terms</h2>
+        <p>Many people here are not sure what services they are entitled to, or how to raise a concern with local government. Issues that affect many households are often raised alone, one family at a time.</p>
+        <h2>What HCDG does</h2>
+        <ul>
+          <li>Explains rights in plain language, with no legal jargon.</li>
+          <li>Helps communities prepare and present concerns to local councils.</li>
+          <li>Follows up on service delivery in health, education and water.</li>
+          <li>Works with other community groups on shared priorities.</li>
+        </ul>
+        <h2>Who it helps</h2>
+        <p>Households, farmers, young people and local leaders.</p>
+        <h2>Take part</h2>
+        <p>Tell us about an issue affecting your village. We will help you take it forward.</p>
+      `
+    },
+    "health-outreaches": {
+      title: "Health outreaches",
+      summary: "Regular village visits for testing, referral, awareness and follow-up on HIV, TB, malaria, diabetes and maternal health.",
+      html: `
+        <h2>The problem, in Kakinzi terms</h2>
+        <p>Getting to a health centre can take time and money that many families here do not have. Testing and screening services arrive rarely, and stigma stops some people from seeking them at all.</p>
+        <h2>What HCDG does</h2>
+        <ul>
+          <li>HIV/AIDS, TB, malaria and diabetes awareness sessions.</li>
+          <li>Maternal and child health support and referral.</li>
+          <li>Connecting people to nearby health centres.</li>
+          <li>Stigma reduction through community conversations.</li>
+          <li>Music, dance and drama for behaviour change.</li>
+        </ul>
+        <h2>Who it helps</h2>
+        <p>Young mothers, fathers, women, youth, orphaned and vulnerable children, and elders.</p>
+        <h2>Take part</h2>
+        <p>We will list upcoming outreaches here as dates are confirmed.</p>
+      `
+    },
+    "basic-education": {
+      title: "Basic education",
+      summary: "Support for children's schooling — learning materials, reading clubs and follow-up with families.",
+      html: `
+        <h2>The problem, in Kakinzi terms</h2>
+        <p>Some children miss school because of cost, distance, or the need to help at home. Even when they attend, reading and writing are often held back by a lack of books and quiet study time.</p>
+        <h2>What HCDG does</h2>
+        <ul>
+          <li>Learning material support where funds allow.</li>
+          <li>Reading clubs and holiday learning sessions.</li>
+          <li>Follow-up visits with families where a child is often absent.</li>
+          <li>Liaison with local schools.</li>
+        </ul>
+        <h2>Who it helps</h2>
+        <p>Primary-school children, and their families.</p>
+        <h2>Take part</h2>
+        <p>Sponsor a child's reading material, or volunteer to run a reading club.</p>
+      `
+    },
+    "housing": {
+      title: "Housing",
+      summary: "Supporting families to improve safety, shelter and sanitation, one household at a time.",
+      html: `
+        <h2>The problem, in Kakinzi terms</h2>
+        <p>Some households live in shelters that leak, or lack basic sanitation. Improvements are often possible with local materials and shared labour, but the knowledge and coordination are not always there.</p>
+        <h2>What HCDG does</h2>
+        <ul>
+          <li>Advises on simple, low-cost improvements to existing homes.</li>
+          <li>Organises community labour for the neediest cases.</li>
+          <li>Links families to relevant services and materials.</li>
+        </ul>
+        <h2>Who it helps</h2>
+        <p>Widows, elders, and the most vulnerable households in the parish.</p>
+        <h2>Take part</h2>
+        <p>If you have skills in building or carpentry, we would like to hear from you.</p>
+      `
+    },
+    "climate-change": {
+      title: "Climate change advocacy",
+      summary: "Local action on soil, trees, water and weather — led by the people who depend on them most.",
+      html: `
+        <h2>The problem, in Kakinzi terms</h2>
+        <p>Rain is less predictable than it was. Trees have been cut for fuel and timber, soil is washing away, and families are feeling the effect on their gardens and water sources.</p>
+        <h2>What HCDG does</h2>
+        <ul>
+          <li>Tree planting in homes, schools and public land.</li>
+          <li>Awareness sessions on soil, water and fuel-saving practices.</li>
+          <li>Advocacy with local leaders on environmental priorities.</li>
+        </ul>
+        <h2>Who it helps</h2>
+        <p>Farmers, schoolchildren and everyone who relies on the land.</p>
+        <h2>Take part</h2>
+        <p>Plant with us on the next planting day. Trees and guidance are provided.</p>
+      `
+    },
+    "vocational-training": {
+      title: "Vocational training",
+      summary: "Skills that people here can use to earn a living, taught in the villages where they live.",
+      html: `
+        <h2>The problem, in Kakinzi terms</h2>
+        <p>Jobs are few. Many young people leave school without a practical skill, and the trades that are needed nearby — tailoring, carpentry, welding, catering, agri-business — are not always taught locally.</p>
+        <h2>What HCDG does</h2>
+        <ul>
+          <li>Links learners to local artisans and trainers.</li>
+          <li>Runs short practical skills sessions.</li>
+          <li>Supports graduates to form small enterprises.</li>
+        </ul>
+        <h2>Who it helps</h2>
+        <p>Young people, young mothers, and anyone looking for a fresh start.</p>
+        <h2>Take part</h2>
+        <p>If you are an artisan willing to teach, or a young person ready to learn, contact us.</p>
+      `
+    },
+    "teenage-pregnancy-prevention": {
+      title: "Teenage pregnancy prevention",
+      summary: "A calm, private source of information and referral for young people and the people who care for them.",
+      html: `
+        <h2>The problem, in Kakinzi terms</h2>
+        <p>When a girl becomes pregnant, her schooling and her options often narrow sharply. Many young people do not have access to clear information, or to a trusted place to ask questions.</p>
+        <h2>What HCDG does</h2>
+        <ul>
+          <li>Runs school and community sessions on age-appropriate health information.</li>
+          <li>Links young people to trusted health and social services.</li>
+          <li>Supports young mothers to return to school.</li>
+        </ul>
+        <h2>Who it helps</h2>
+        <p>Young people, parents, teachers and community leaders.</p>
+        <h2>Where to get help</h2>
+        <p>Referral contacts will be listed here once they are confirmed with our partners. If you need support now, please speak to a health worker at your nearest health centre.</p>
+        <p><em>This page stores nothing. No forms, no tracking, no analytics.</em></p>
+      `
+    },
+    "development-planning": {
+      title: "Development planning",
+      summary: "Helping the community decide its own priorities, and present them clearly to those who can act.",
+      html: `
+        <h2>The problem, in Kakinzi terms</h2>
+        <p>Many plans are made for a village, not with it. When a community has not agreed its own priorities, it is harder to make a case to local government or partners.</p>
+        <h2>What HCDG does</h2>
+        <ul>
+          <li>Community meetings to agree the top priorities each year.</li>
+          <li>Support for village planning documents.</li>
+          <li>Follow-up with duty-bearers on what was agreed.</li>
+        </ul>
+        <h2>Who it helps</h2>
+        <p>Households, village councils and local leaders.</p>
+        <h2>Take part</h2>
+        <p>Ask for a community planning meeting in your village.</p>
+      `
+    }
+  };
+
+  var key = new URLSearchParams(location.search).get('t') || 'community-education';
+  var topic = TOPICS[key] || TOPICS['community-education'];
+  document.getElementById('crumb').textContent = topic.title;
+  document.getElementById('title').textContent = topic.title;
+  document.getElementById('summary').textContent = topic.summary;
+  document.getElementById('body').innerHTML = topic.html;
+  document.title = topic.title + ' — HCDG';
+  </script>
+</body>
+</html>

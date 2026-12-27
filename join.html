@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join — HCDG</title>
+  <meta name="description" content="Become a member of Hope Community Development Group.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section>
+      <div class="container measure">
+        <p class="eyebrow">Membership</p>
+        <h1>Join HCDG</h1>
+        <p>Open to anyone over 18, in Uganda or abroad, and to organizations with similar aims.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container grid-asym">
+        <div><p class="eyebrow">What it costs</p></div>
+        <div>
+          <h2>Membership fees</h2>
+          <p>Membership fee: <strong>UGX 100,000</strong><br>
+             Annual subscription: <strong>UGX 20,000</strong></p>
+          <p>You receive a membership card and a receipt for every payment.</p>
+          <h3>Member rights and duties</h3>
+          <p>A plain-language summary is included in the constitution. Request a copy from any officer.</p>
+          <h3>How to join</h3>
+          <ol>
+            <li>Fill in the form below.</li>
+            <li>An officer contacts you.</li>
+            <li>You pay and receive your membership card.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container measure">
+        <h2>Application form</h2>
+        <form class="membership" action="send.php" method="post">
+          <div class="field">
+            <label for="name">Full names *</label>
+            <input id="name" name="name" required>
+          </div>
+          <div class="field">
+            <label for="address">Current address *</label>
+            <input id="address" name="address" required>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="origin">Village / town of origin *</label>
+              <input id="origin" name="origin" required>
+            </div>
+            <div class="field">
+              <label for="dob">Date of birth *</label>
+              <input id="dob" name="dob" type="date" required>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="phone">Phone *</label>
+              <input id="phone" name="phone" type="tel" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email">
+            </div>
+          </div>
+          <div class="field">
+            <label for="type">I am joining as</label>
+            <select id="type" name="type">
+              <option value="individual">Individual</option>
+              <option value="organization">Organization</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="org">Organization name (if applicable)</label>
+            <input id="org" name="org">
+          </div>
+          <div class="hp" aria-hidden="true">
+            <label for="website">Leave blank</label>
+            <input id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="checkbox">
+            <input id="agree" name="agree" type="checkbox" required>
+            <label for="agree">I agree that my details can be used as described in the Privacy Policy. *</label>
+          </div>
+          <div><button class="btn btn-gold" type="submit">Send my application</button></div>
+          <p style="font-size: .85rem; color: var(--ink-soft);">
+            By applying you confirm that you are over 18. Officers will confirm your date of birth.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="header.js"></script>
+  <script src="footer.js"></script>
+</body>
+</html>
